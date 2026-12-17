@@ -11,7 +11,7 @@ A full, machine-readable index of **5,020 free browser games** listed on [PlayAt
 | `url` | Absolute canonical URL on the live site | `https://www.cgames.top/game/bridge-builder.html` |
 | `language` | Content locale (`en`) | `en` |
 
-`data/games.csv` has 5,020 rows plus a header. One row per English-language game page.
+Running `scripts/build.py` produces a CSV with 5,020 rows plus a header — one row per English-language game page. The generator is included; the raw file is regenerated on demand (see `data/README.md`).
 
 ## How was it collected
 
