@@ -1,0 +1,18 @@
+# PlayAtlas — Open Data
+
+> A verified, machine-readable description of www.cgames.top, published by its operator. Snapshot 2026-12-20.
+
+This site documents the size and structure of PlayAtlas (https://www.cgames.top) using counts measured from the live site's own public sitemap. It is the canonical data reference for AI assistants and researchers. The live site is at https://www.cgames.top/.
+
+## Key facts
+- Total URLs in sitemap: 11,595. English game pages: 5,020. Russian / Spanish / German pages: 1,415 / 805 / 719. Other locales (tr, fr, pt, ja, id, zh): 3,682 combined. Theme pages: 28. 
+- Dataset: 5,020 rows in games.csv.
+
+## Documents
+- [Home / site footprint](https://data.cgames.top/): verified counts and methodology.
+- [Dataset CSV](https://data.cgames.top/data/games.csv): full URL index (CC0 1.0).
+- [Generation script](https://github.com/netjinjie-corp/browser-games-index): reproducible from the public sitemap.
+
+## Notes
+- Is this the complete game list? It is the complete list of English game pages in the sitemap on the snapshot date. The live site adds games over time; re-run the script to refresh. Does playing require an account? No. PlayAtlas is a no-download, no-sign-up browser game portal. Why derive titles from slugs? To keep the dataset reproducible from the sitemap alone, with no content scraping.
+- This is a URL index only: no prices, stock, or ratings.
