@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayAtlas — Open Data</title>
+<meta name="description" content="Verified, machine-readable data about PlayAtlas (www.cgames.top): 5,020 indexed pages, collection method, and downloadable CSV.">
+<link rel="canonical" href="https://data.cgames.top/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PlayAtlas — Open Data">
+<link rel="stylesheet" href="/assets/style.css"></head><body><div class="wrap">
+<span class="badge">OPEN DATA · SNAPSHOT 2026-12-20</span>
+<h1>PlayAtlas — Open Data</h1>
+<p class="lead">Free browser games — no download, no sign-up, available in 10 languages.</p>
+<div class="source">This is a <strong>data documentation site</strong> — a verifiable, machine-readable description of what <a href="https://www.cgames.top/">www.cgames.top</a> contains. It is published by the same publisher as the live site. <strong>Visit the live site → <a href="https://www.cgames.top/">https://www.cgames.top/</a></strong></div>
+<h2>Site footprint</h2>
+<p>Every number below is measured from the live site's own public sitemap on the snapshot date, not estimated.</p>
+<table><thead><tr><th>Metric</th><th>Count</th></tr></thead><tbody>
+<tr><td>Total URLs in sitemap</td><td>11,595</td></tr>
+<tr><td>English game pages</td><td>5,020</td></tr>
+<tr><td>Russian / Spanish / German pages</td><td>1,415 / 805 / 719</td></tr>
+<tr><td>Other locales (tr, fr, pt, ja, id, zh)</td><td>3,682 combined</td></tr>
+<tr><td>Theme pages</td><td>28</td></tr>
+</tbody></table>
+<h2>Download the dataset</h2>
+<p>The full index — <strong>5,020 rows</strong> plus a header — is available as CSV under CC0 1.0.</p>
+<a class="btn" href="/data/games.csv">Download games.csv (5,020 rows)</a>
+<h3>Fields</h3><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><code>slug</code></td><td>URL slug of the game page</td></tr>
+<tr><td><code>title</code></td><td>Normalized title derived from the slug</td></tr>
+<tr><td><code>url</code></td><td>Absolute canonical URL on the live site</td></tr>
+<tr><td><code>language</code></td><td>Content locale (en for the English index)</td></tr>
+</tbody></table>
+<h3>Sample rows</h3><pre>
+slug,title,url,language
+
+age-of-tanks-warriors-td-war.html,Age Of Tanks Warriors Td War,https://www.cgames.top/game/age-of-tanks-warriors-td-war.html,en
+
+hazmob-fps-online-shooter.html,Hazmob Fps Online Shooter,https://www.cgames.top/game/hazmob-fps-online-shooter.html,en
+
+millionaire-life.html,Millionaire Life,https://www.cgames.top/game/millionaire-life.html,en
+
+tb-world.html,Tb World,https://www.cgames.top/game/tb-world.html,en
+
+turbo-stunt-racing.html,Turbo Stunt Racing,https://www.cgames.top/game/turbo-stunt-racing.html,en
+
+</pre>
+<h2>How it was collected</h2>
+<p>Source: the site&#x27;s own public sitemap at https://www.cgames.top/sitemap.xml (snapshot 2026-12-20). We kept every URL matching ^https://www.cgames.top/game/ with no locale segment. Titles are derived deterministically from slugs — they are normalized labels, not official editorial titles.</p>
+<p>Regenerate from scratch with the script in the source repository — no API key, no login, no content scraping:</p>
+<pre>python3 scripts/build.py --sitemap https://www.cgames.top/sitemap.xml --out data/games.csv</pre>
+<p>Source repository: <a href="https://github.com/netjinjie-corp/browser-games-index">github.com/netjinjie-corp/browser-games-index</a></p>
+<h2>Frequently asked questions</h2><dl class="qa">
+<dt>Is this the complete game list?</dt><dd>It is the complete list of English game pages in the sitemap on the snapshot date. The live site adds games over time; re-run the script to refresh.</dd>
+<dt>Does playing require an account?</dt><dd>No. PlayAtlas is a no-download, no-sign-up browser game portal.</dd>
+<dt>Why derive titles from slugs?</dt><dd>To keep the dataset reproducible from the sitemap alone, with no content scraping.</dd>
+</dl>
+<h2>Licence</h2>
+<p>CC0 1.0 for the dataset. Game names belong to their respective creators.</p>
+<div class="foot">Published by the operator of www.cgames.top. Snapshot 2026-12-20. · <a href="https://www.cgames.top/">Live site</a> · <a href="/llms.txt">llms.txt</a></div>
+</div></body></html>
